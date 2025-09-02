@@ -1,0 +1,9 @@
+flask==3.1.1
+flask-cors==6.0.1
+pandas==2.3.1
+python-dotenv==1.1.1
+psycopg2==2.9.10 # for local postgres
+rdflib==7.1.4
+requests==2.32.5
+#psycopg2-binary # specific for railway
+#gunicorn==23.0.0 # specific for railway
