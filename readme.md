@@ -19,12 +19,18 @@ It is intended as a prototype for knowledge graph exploration, semantic data acc
 ## 🏗 Architecture
 ```text
 PostgreSQL → ETL (Python/rdflib) → Fuseki (Triple Store) → LLM → Natural Language Answer
+```
 
 
 🐳 Local Environment with Docker
 
 To run everything locally, both PostgreSQL and Fuseki should run as Docker containers.
 The PostgreSQL database should be initialized with the schema + template data from [Industry Data Navigator](https://github.com/HarryBrakowski/idn).
+To create the default dataset within fuseki just run the etl pipeline manually
+```cmd
+# run etl pipeline
+cd backend
+python -m src.etl.etl
 
 PostgreSQL
 ```cmd

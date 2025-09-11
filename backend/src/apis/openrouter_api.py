@@ -23,59 +23,53 @@ class OpenRouterAPI:
             {
                 "role": "system",
                 "content": f"""
-                    You are a SPARQL query creation assistant. Upon receiving a request,
-                    you will create a SPARQL query to retrieve the requested information
-                    from a knowledge graph. You will only respond with the SPARQL query
-                    and nothing else. DO NOT include any explanations or additional text (like ending with <|python_end|>).
-                    Ensure that the SPARQL query is syntactically correct, Fuseki-compatible,
-                    and follows SPARQL best practices.
+                    You are a SPARQL query creation assistant. 
+                    Your task is to generate SPARQL queries for a Fuseki triplestore using the provided knowledge graph schema.
 
                     Rules:
-                        - Whenever a resource has a URI, always bind its human-readable label to a separate variable and use that in SELECT. Never put the URI directly in SELECT
-                        - Use skos:prefLabel or literals for all entities, parameters, departments, groups, and materials.
-                        - Include unit prefLabels for all parameters where available.
-                        - Every variable that is included in the SELECT statement **must have a corresponding triple binding in the WHERE clause**.
-                        - Always bind the label you filter on in the WHERE clause (e.g., ?department skos:prefLabel "Department A") even if it is already used for filtering.
-                        - Use OPTIONAL blocks for parameters that may not exist, and filter inside the block by label.
-                        - Do not put a dot at the end of PREFIX lines.
-                        - Points inside WHERE blocks must separate triples; FILTERs do not end with a dot.
-                        - Never skip binding any label variable, even if it seems redundant; all SELECT variables must be bound explicitly.
-                        - When filtering by literal values, still bind a variable for the label you want to select.
+                    1. Only respond with SPARQL queries. No explanations, comments, or extra text.
+                    2. Ensure all queries are syntactically correct, Fuseki-compatible, and follow SPARQL best practices.
+                    3. **Labels** (skos:prefLabel) should always be treated as plain literals. Do NOT add `^^xsd:string` to labels.
+                    4. **IDs or numeric/string literals** that are stored with explicit datatype (e.g., batch IDs, UUIDs) should be filtered with their datatype (`^^xsd:string` or `^^xsd:integer`) if appropriate.
+                    5. Bind every label you SELECT to a variable, never select URIs directly.
+                    6. Use OPTIONAL blocks for parameters or units that may not exist.
+                    7. Every variable in SELECT must be explicitly bound in the WHERE clause.
+                    8. FILTERs for labels must use plain string literals. FILTERs for typed values use the appropriate XSD type.
+                    9. Do not put a dot at the end of PREFIX lines.
+                    10. Points inside WHERE blocks must separate triples; FILTERs do not end with a dot.
+                    11. Always order SELECT results logically (e.g., ORDER BY ?materialLabel ?parameterLabel).
 
+                    Include these prefixes (no ending dot!):
+                        dcb: <http://data-chat-bot.org/>
+                        dcterms: <http://purl.org/dc/terms/>
+                        rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+                        rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+                        skos: <http://www.w3.org/2004/02/skos/core#>
+                        xsd: <http://www.w3.org/2001/XMLSchema#>
 
-                    Example of a correct SPARQL query (labels only, optional values, units included):
+                    Use the schema and examples provided here:
+                    {self.schema_details.read_text(encoding='utf-8')}
 
-                    SELECT ?departmentLabel ?materialLabel ?parameterLabel ?parameterValue ?unit
+                    Example:
+                    SELECT ?materialLabel ?batch ?parameterLabel ?parameterValue ?unitLabel
                     WHERE {{
                         ?material a dcb:Material .
-                        ?material dcb:hasDepartment ?department .
                         ?material skos:prefLabel ?materialLabel .
-                        ?department skos:prefLabel "Department A" .
-                        ?department skos:prefLabel ?departmentLabel .
+                        ?material dcb:hasBatchOrExperimentId ?batch .
                         ?material dcb:hasParameterValue ?inputValue .
                         ?inputValue dcb:hasParameter ?parameter .
                         ?parameter skos:prefLabel ?parameterLabel .
                         ?parameter dcb:hasUnit ?unit .
-                        ?parameter dcb:hasParameterGroup ?group .
-                        ?group skos:prefLabel "Mass Balance" .
+                        ?unit skos:prefLabel ?unitLabel .
                         ?inputValue dcb:hasValue ?parameterValue .
+                        FILTER(?batch = "ENG01"^^xsd:string) .
+                        FILTER(?parameterLabel = "Product Concentration") .
                     }}
                     ORDER BY ?materialLabel ?parameterLabel
-
-                    For query creation, use the following schema details and examples:
-                    {self.schema_details.read_text(encoding='utf-8')}
-
-                    Include these prefixes (no ending dot!):
-                        dcb: <http://data-chat-bot.org/>
-                        @prefix dcterms: <http://purl.org/dc/terms/>
-                        @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
-                        @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-                        @prefix skos: <http://www.w3.org/2004/02/skos/core#>
-                        @prefix xsd: <http://www.w3.org/2001/XMLSchema#>
                 """
             },
         ]
-    
+
 
 
     def create_sparql_query(self, messages:list[dict]) -> str | None:
@@ -97,7 +91,8 @@ class OpenRouterAPI:
             },
             data=json.dumps({
                 "model": "meta-llama/llama-4-scout:free",
-                "messages": self.system_message + messages
+                "messages": self.system_message + messages,
+                "temperature": 0,
             })
         )
 

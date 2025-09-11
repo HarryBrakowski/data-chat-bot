@@ -31,6 +31,10 @@ dcb:Unit a rdfs:Class .
 
 dcb:UnitProcedure a rdfs:Class .
 
+dcb:hasBatchOrExperimentId a rdf:Property ;
+    rdfs:domain dcb:Material ;
+    rdfs:range xsd:string .
+
 dcb:hasDepartment a rdf:Property ;
     rdfs:domain dcb:Material ;
     rdfs:range dcb:MaterialSelectOption .
@@ -76,6 +80,7 @@ dcb:hasValue a rdf:Property ;
     rdfs:range xsd:string .
 
 <http://data-chat-bot.org/material/1> a dcb:Material ;
+    dcb:hasBatchOrExperimentId "ENG01"^^xsd:string ;
     dcb:hasDepartment <http://data-chat-bot.org/material_select_option/3> ;
     dcb:hasOperation <http://data-chat-bot.org/material_select_option/22> ;
     dcb:hasParameterValue <http://data-chat-bot.org/input_value/1>,
@@ -87,12 +92,97 @@ dcb:hasValue a rdf:Property ;
     dcb:hasProcedure <http://data-chat-bot.org/material_select_option/5> ;
     dcb:hasProject <http://data-chat-bot.org/material_select_option/1> ;
     dcb:hasUnitProcedure <http://data-chat-bot.org/material_select_option/19> ;
-    dcb:uuid "7d560a08-2d80-4bd4-acfe-a17c0bb71edb"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.019191"^^xsd:dateTime ;
+    dcb:uuid "08e1b8cb-6bac-49c4-a99d-8fefa0be900b"^^xsd:string ;
+    dcterms:created "2025-09-11T08:34:22.663413"^^xsd:dateTime ;
     dcterms:description "" ;
     skos:prefLabel "Seed Train" .
 
+<http://data-chat-bot.org/material/10> a dcb:Material ;
+    dcb:hasBatchOrExperimentId "ENG02"^^xsd:string ;
+    dcb:hasDepartment <http://data-chat-bot.org/material_select_option/3> ;
+    dcb:hasOperation <http://data-chat-bot.org/material_select_option/22> ;
+    dcb:hasProcedure <http://data-chat-bot.org/material_select_option/5> ;
+    dcb:hasProject <http://data-chat-bot.org/material_select_option/1> ;
+    dcb:hasUnitProcedure <http://data-chat-bot.org/material_select_option/21> ;
+    dcb:uuid "e56c2300-0194-4c28-910f-e4902f2001b4"^^xsd:string ;
+    dcterms:created "2025-09-11T08:34:22.663453"^^xsd:dateTime ;
+    dcterms:description "" ;
+    skos:prefLabel "Harvest" .
+
+<http://data-chat-bot.org/material/11> a dcb:Material ;
+    dcb:hasBatchOrExperimentId "ENG02"^^xsd:string ;
+    dcb:hasDepartment <http://data-chat-bot.org/material_select_option/3> ;
+    dcb:hasOperation <http://data-chat-bot.org/material_select_option/16> ;
+    dcb:hasProcedure <http://data-chat-bot.org/material_select_option/5> ;
+    dcb:hasProject <http://data-chat-bot.org/material_select_option/1> ;
+    dcb:hasUnitProcedure <http://data-chat-bot.org/material_select_option/7> ;
+    dcb:uuid "c8892b93-8f3c-41a2-acb6-8340f0bd5c5c"^^xsd:string ;
+    dcterms:created "2025-09-11T08:34:22.663456"^^xsd:dateTime ;
+    dcterms:description "" ;
+    skos:prefLabel "Clarified Harvest" .
+
+<http://data-chat-bot.org/material/12> a dcb:Material ;
+    dcb:hasBatchOrExperimentId "ENG02"^^xsd:string ;
+    dcb:hasDepartment <http://data-chat-bot.org/material_select_option/3> ;
+    dcb:hasOperation <http://data-chat-bot.org/material_select_option/14> ;
+    dcb:hasProcedure <http://data-chat-bot.org/material_select_option/5> ;
+    dcb:hasProject <http://data-chat-bot.org/material_select_option/1> ;
+    dcb:hasUnitProcedure <http://data-chat-bot.org/material_select_option/6> ;
+    dcb:uuid "6976662f-b13b-4a0c-9db2-56732de6ed35"^^xsd:string ;
+    dcterms:created "2025-09-11T08:34:22.663460"^^xsd:dateTime ;
+    dcterms:description "" ;
+    skos:prefLabel "CHR Eluate" .
+
+<http://data-chat-bot.org/material/13> a dcb:Material ;
+    dcb:hasBatchOrExperimentId "ENG02"^^xsd:string ;
+    dcb:hasDepartment <http://data-chat-bot.org/material_select_option/3> ;
+    dcb:hasOperation <http://data-chat-bot.org/material_select_option/17> ;
+    dcb:hasProcedure <http://data-chat-bot.org/material_select_option/5> ;
+    dcb:hasProject <http://data-chat-bot.org/material_select_option/1> ;
+    dcb:hasUnitProcedure <http://data-chat-bot.org/material_select_option/10> ;
+    dcb:uuid "0b2ee889-3453-45d5-adbd-4190ad97d03a"^^xsd:string ;
+    dcterms:created "2025-09-11T08:34:22.663463"^^xsd:dateTime ;
+    dcterms:description "" ;
+    skos:prefLabel "Virus Inactivated Intermediate" .
+
+<http://data-chat-bot.org/material/14> a dcb:Material ;
+    dcb:hasBatchOrExperimentId "ENG02"^^xsd:string ;
+    dcb:hasDepartment <http://data-chat-bot.org/material_select_option/3> ;
+    dcb:hasOperation <http://data-chat-bot.org/material_select_option/24> ;
+    dcb:hasProcedure <http://data-chat-bot.org/material_select_option/5> ;
+    dcb:hasProject <http://data-chat-bot.org/material_select_option/1> ;
+    dcb:hasUnitProcedure <http://data-chat-bot.org/material_select_option/6> ;
+    dcb:uuid "fdec57d9-f926-4b2b-8d31-652a5cad14cc"^^xsd:string ;
+    dcterms:created "2025-09-11T08:34:22.663467"^^xsd:dateTime ;
+    dcterms:description "" ;
+    skos:prefLabel "CHR Flowthrough" .
+
+<http://data-chat-bot.org/material/15> a dcb:Material ;
+    dcb:hasBatchOrExperimentId "ENG02"^^xsd:string ;
+    dcb:hasDepartment <http://data-chat-bot.org/material_select_option/3> ;
+    dcb:hasOperation <http://data-chat-bot.org/material_select_option/13> ;
+    dcb:hasProcedure <http://data-chat-bot.org/material_select_option/5> ;
+    dcb:hasProject <http://data-chat-bot.org/material_select_option/1> ;
+    dcb:hasUnitProcedure <http://data-chat-bot.org/material_select_option/8> ;
+    dcb:uuid "2e40b23a-0476-40ab-bb6f-12b731c97158"^^xsd:string ;
+    dcterms:created "2025-09-11T08:34:22.663470"^^xsd:dateTime ;
+    dcterms:description "" ;
+    skos:prefLabel "TFF Concentrate" .
+
+<http://data-chat-bot.org/material/16> a dcb:Material ;
+    dcb:hasBatchOrExperimentId "ENG02"^^xsd:string ;
+    dcb:hasDepartment <http://data-chat-bot.org/material_select_option/3> ;
+    dcb:hasOperation <http://data-chat-bot.org/material_select_option/17> ;
+    dcb:hasProcedure <http://data-chat-bot.org/material_select_option/5> ;
+    dcb:hasProject <http://data-chat-bot.org/material_select_option/1> ;
+    dcb:hasUnitProcedure <http://data-chat-bot.org/material_select_option/9> ;
+    dcb:uuid "62c1dcbb-bc91-4a05-a3e7-94b4ceda8a1b"^^xsd:string ;
+    dcterms:created "2025-09-11T08:34:22.663474"^^xsd:dateTime ;
+    dcterms:description "" ;
+    skos:prefLabel "Formulated Product" .
+
 <http://data-chat-bot.org/material/2> a dcb:Material ;
+    dcb:hasBatchOrExperimentId "ENG01"^^xsd:string ;
     dcb:hasDepartment <http://data-chat-bot.org/material_select_option/3> ;
     dcb:hasOperation <http://data-chat-bot.org/material_select_option/22> ;
     dcb:hasParameterValue <http://data-chat-bot.org/input_value/10>,
@@ -104,12 +194,13 @@ dcb:hasValue a rdf:Property ;
     dcb:hasProcedure <http://data-chat-bot.org/material_select_option/5> ;
     dcb:hasProject <http://data-chat-bot.org/material_select_option/1> ;
     dcb:hasUnitProcedure <http://data-chat-bot.org/material_select_option/21> ;
-    dcb:uuid "86173cd0-ca58-405f-b0c1-35054a1210a9"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.019201"^^xsd:dateTime ;
+    dcb:uuid "ebc0f10e-9a06-47ac-be4a-8f380f6079f4"^^xsd:string ;
+    dcterms:created "2025-09-11T08:34:22.663422"^^xsd:dateTime ;
     dcterms:description "" ;
     skos:prefLabel "Harvest" .
 
 <http://data-chat-bot.org/material/3> a dcb:Material ;
+    dcb:hasBatchOrExperimentId "ENG01"^^xsd:string ;
     dcb:hasDepartment <http://data-chat-bot.org/material_select_option/3> ;
     dcb:hasOperation <http://data-chat-bot.org/material_select_option/16> ;
     dcb:hasParameterValue <http://data-chat-bot.org/input_value/11>,
@@ -121,12 +212,13 @@ dcb:hasValue a rdf:Property ;
     dcb:hasProcedure <http://data-chat-bot.org/material_select_option/5> ;
     dcb:hasProject <http://data-chat-bot.org/material_select_option/1> ;
     dcb:hasUnitProcedure <http://data-chat-bot.org/material_select_option/7> ;
-    dcb:uuid "33cf158b-7376-4728-b82f-32188365341d"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.019206"^^xsd:dateTime ;
+    dcb:uuid "3036ee6d-5f8e-4665-8d13-ba24ff90d08b"^^xsd:string ;
+    dcterms:created "2025-09-11T08:34:22.663428"^^xsd:dateTime ;
     dcterms:description "" ;
     skos:prefLabel "Clarified Harvest" .
 
 <http://data-chat-bot.org/material/4> a dcb:Material ;
+    dcb:hasBatchOrExperimentId "ENG01"^^xsd:string ;
     dcb:hasDepartment <http://data-chat-bot.org/material_select_option/3> ;
     dcb:hasOperation <http://data-chat-bot.org/material_select_option/14> ;
     dcb:hasParameterValue <http://data-chat-bot.org/input_value/12>,
@@ -138,12 +230,13 @@ dcb:hasValue a rdf:Property ;
     dcb:hasProcedure <http://data-chat-bot.org/material_select_option/5> ;
     dcb:hasProject <http://data-chat-bot.org/material_select_option/1> ;
     dcb:hasUnitProcedure <http://data-chat-bot.org/material_select_option/6> ;
-    dcb:uuid "4e01987a-9651-4f5d-98a4-33975e7bf27b"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.019209"^^xsd:dateTime ;
+    dcb:uuid "78bc9530-25e8-43c7-907d-02e66ef8d672"^^xsd:string ;
+    dcterms:created "2025-09-11T08:34:22.663432"^^xsd:dateTime ;
     dcterms:description "" ;
     skos:prefLabel "CHR Eluate" .
 
 <http://data-chat-bot.org/material/5> a dcb:Material ;
+    dcb:hasBatchOrExperimentId "ENG01"^^xsd:string ;
     dcb:hasDepartment <http://data-chat-bot.org/material_select_option/3> ;
     dcb:hasOperation <http://data-chat-bot.org/material_select_option/17> ;
     dcb:hasParameterValue <http://data-chat-bot.org/input_value/13>,
@@ -155,12 +248,13 @@ dcb:hasValue a rdf:Property ;
     dcb:hasProcedure <http://data-chat-bot.org/material_select_option/5> ;
     dcb:hasProject <http://data-chat-bot.org/material_select_option/1> ;
     dcb:hasUnitProcedure <http://data-chat-bot.org/material_select_option/10> ;
-    dcb:uuid "b5584e16-6d59-4323-8bf1-333ff302077b"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.019213"^^xsd:dateTime ;
+    dcb:uuid "5beb9eda-f419-49a8-b234-d21382fc9cfd"^^xsd:string ;
+    dcterms:created "2025-09-11T08:34:22.663435"^^xsd:dateTime ;
     dcterms:description "" ;
     skos:prefLabel "Virus Inactivated Intermediate" .
 
 <http://data-chat-bot.org/material/6> a dcb:Material ;
+    dcb:hasBatchOrExperimentId "ENG01"^^xsd:string ;
     dcb:hasDepartment <http://data-chat-bot.org/material_select_option/3> ;
     dcb:hasOperation <http://data-chat-bot.org/material_select_option/24> ;
     dcb:hasParameterValue <http://data-chat-bot.org/input_value/14>,
@@ -172,12 +266,13 @@ dcb:hasValue a rdf:Property ;
     dcb:hasProcedure <http://data-chat-bot.org/material_select_option/5> ;
     dcb:hasProject <http://data-chat-bot.org/material_select_option/1> ;
     dcb:hasUnitProcedure <http://data-chat-bot.org/material_select_option/6> ;
-    dcb:uuid "4f9145ae-83f6-4287-8d20-8826b3a7278c"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.019217"^^xsd:dateTime ;
+    dcb:uuid "dc07cb6e-cecd-4af3-aae4-9a597c7e765d"^^xsd:string ;
+    dcterms:created "2025-09-11T08:34:22.663439"^^xsd:dateTime ;
     dcterms:description "" ;
     skos:prefLabel "CHR Flowthrough" .
 
 <http://data-chat-bot.org/material/7> a dcb:Material ;
+    dcb:hasBatchOrExperimentId "ENG01"^^xsd:string ;
     dcb:hasDepartment <http://data-chat-bot.org/material_select_option/3> ;
     dcb:hasOperation <http://data-chat-bot.org/material_select_option/13> ;
     dcb:hasParameterValue <http://data-chat-bot.org/input_value/15>,
@@ -189,12 +284,13 @@ dcb:hasValue a rdf:Property ;
     dcb:hasProcedure <http://data-chat-bot.org/material_select_option/5> ;
     dcb:hasProject <http://data-chat-bot.org/material_select_option/1> ;
     dcb:hasUnitProcedure <http://data-chat-bot.org/material_select_option/8> ;
-    dcb:uuid "1933c85b-0239-45e5-95ba-60aaef824493"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.019222"^^xsd:dateTime ;
+    dcb:uuid "baf5ebe5-2be6-4455-9a00-e7faaf0b00a6"^^xsd:string ;
+    dcterms:created "2025-09-11T08:34:22.663443"^^xsd:dateTime ;
     dcterms:description "" ;
     skos:prefLabel "TFF Concentrate" .
 
 <http://data-chat-bot.org/material/8> a dcb:Material ;
+    dcb:hasBatchOrExperimentId "ENG01"^^xsd:string ;
     dcb:hasDepartment <http://data-chat-bot.org/material_select_option/3> ;
     dcb:hasOperation <http://data-chat-bot.org/material_select_option/17> ;
     dcb:hasParameterValue <http://data-chat-bot.org/input_value/16>,
@@ -206,59 +302,71 @@ dcb:hasValue a rdf:Property ;
     dcb:hasProcedure <http://data-chat-bot.org/material_select_option/5> ;
     dcb:hasProject <http://data-chat-bot.org/material_select_option/1> ;
     dcb:hasUnitProcedure <http://data-chat-bot.org/material_select_option/9> ;
-    dcb:uuid "95a4c626-3905-415a-ae75-858970a4a284"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.019226"^^xsd:dateTime ;
+    dcb:uuid "3ddcfcfc-35f8-4f28-a2d9-34babd47dd90"^^xsd:string ;
+    dcterms:created "2025-09-11T08:34:22.663446"^^xsd:dateTime ;
     dcterms:description "" ;
     skos:prefLabel "Formulated Product" .
 
+<http://data-chat-bot.org/material/9> a dcb:Material ;
+    dcb:hasBatchOrExperimentId "ENG02"^^xsd:string ;
+    dcb:hasDepartment <http://data-chat-bot.org/material_select_option/3> ;
+    dcb:hasOperation <http://data-chat-bot.org/material_select_option/22> ;
+    dcb:hasProcedure <http://data-chat-bot.org/material_select_option/5> ;
+    dcb:hasProject <http://data-chat-bot.org/material_select_option/1> ;
+    dcb:hasUnitProcedure <http://data-chat-bot.org/material_select_option/19> ;
+    dcb:uuid "73b976b1-42e4-4652-93b6-0da0e26ce8d0"^^xsd:string ;
+    dcterms:created "2025-09-11T08:34:22.663449"^^xsd:dateTime ;
+    dcterms:description "" ;
+    skos:prefLabel "Seed Train" .
+
 <http://data-chat-bot.org/material_select_option/11> a dcb:MaterialSelectOption,
         dcb:Operation ;
-    dcterms:created "2025-08-26T06:24:36.013690"^^xsd:dateTime ;
+    dcterms:created "2025-09-11T08:34:22.656194"^^xsd:dateTime ;
     skos:prefLabel "pH Adjustment" .
 
 <http://data-chat-bot.org/material_select_option/12> a dcb:MaterialSelectOption,
         dcb:Operation ;
-    dcterms:created "2025-08-26T06:24:36.013691"^^xsd:dateTime ;
+    dcterms:created "2025-09-11T08:34:22.656195"^^xsd:dateTime ;
     skos:prefLabel "Conductivity Adjustment" .
 
 <http://data-chat-bot.org/material_select_option/15> a dcb:MaterialSelectOption,
         dcb:Operation ;
-    dcterms:created "2025-08-26T06:24:36.013693"^^xsd:dateTime ;
+    dcterms:created "2025-09-11T08:34:22.656197"^^xsd:dateTime ;
     skos:prefLabel "Chromatography - Wash" .
 
 <http://data-chat-bot.org/material_select_option/18> a dcb:MaterialSelectOption,
         dcb:Operation ;
-    dcterms:created "2025-08-26T06:24:36.013694"^^xsd:dateTime ;
+    dcterms:created "2025-09-11T08:34:22.656198"^^xsd:dateTime ;
     skos:prefLabel "Temperature Adjustment" .
 
 <http://data-chat-bot.org/material_select_option/2> a dcb:MaterialSelectOption,
         dcb:Project ;
-    dcterms:created "2025-08-26T06:24:36.013684"^^xsd:dateTime ;
+    dcterms:created "2025-09-11T08:34:22.656188"^^xsd:dateTime ;
     skos:prefLabel "Project B" .
 
 <http://data-chat-bot.org/material_select_option/20> a dcb:MaterialSelectOption,
         dcb:UnitProcedure ;
-    dcterms:created "2025-08-26T06:24:36.013696"^^xsd:dateTime ;
+    dcterms:created "2025-09-11T08:34:22.656200"^^xsd:dateTime ;
     skos:prefLabel "Batch Fermentation" .
 
 <http://data-chat-bot.org/material_select_option/23> a dcb:MaterialSelectOption,
         dcb:Operation ;
-    dcterms:created "2025-08-26T06:24:36.013698"^^xsd:dateTime ;
+    dcterms:created "2025-09-11T08:34:22.656201"^^xsd:dateTime ;
     skos:prefLabel "Stirring" .
 
 <http://data-chat-bot.org/material_select_option/4> a dcb:MaterialSelectOption,
         dcb:Procedure ;
-    dcterms:created "2025-08-26T06:24:36.013685"^^xsd:dateTime ;
+    dcterms:created "2025-09-11T08:34:22.656190"^^xsd:dateTime ;
     skos:prefLabel "Lab Experiment" .
 
 <http://data-chat-bot.org/parameter_select_option/11> a dcb:ParameterSelectOption,
         dcb:Unit ;
-    dcterms:created "2025-08-26T06:24:35.999386"^^xsd:dateTime ;
+    dcterms:created "2025-09-11T08:34:22.642183"^^xsd:dateTime ;
     skos:prefLabel "L" .
 
 <http://data-chat-bot.org/parameter_select_option/5> a dcb:ParameterGroup,
         dcb:ParameterSelectOption ;
-    dcterms:created "2025-08-26T06:24:35.999382"^^xsd:dateTime ;
+    dcterms:created "2025-09-11T08:34:22.642179"^^xsd:dateTime ;
     skos:prefLabel "Equipment" .
 
 <http://data-chat-bot.org/parameter_type/largeText> a dcb:ParameterType ;
@@ -270,326 +378,276 @@ dcb:hasValue a rdf:Property ;
 <http://data-chat-bot.org/input_value/1> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/1> ;
     dcb:hasValue "0.50"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025627"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670717"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/10> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/2> ;
     dcb:hasValue "2000"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025637"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670726"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/11> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/2> ;
     dcb:hasValue "1900"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025638"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670727"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/12> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/2> ;
     dcb:hasValue "800"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025638"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670728"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/13> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/2> ;
     dcb:hasValue "780"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025639"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670728"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/14> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/2> ;
     dcb:hasValue "700"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025640"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670729"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/15> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/2> ;
     dcb:hasValue "300"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025640"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670730"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/16> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/2> ;
     dcb:hasValue "400"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025641"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670730"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/17> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/3> ;
     dcb:hasValue "100"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025642"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670731"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/18> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/3> ;
     dcb:hasValue "20000"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025642"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670731"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/19> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/3> ;
     dcb:hasValue "19000"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025643"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670732"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/2> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/1> ;
     dcb:hasValue "10.00"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025632"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670721"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/20> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/3> ;
     dcb:hasValue "17480"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025643"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670732"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/21> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/3> ;
     dcb:hasValue "17130"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025644"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670733"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/22> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/3> ;
     dcb:hasValue "16274"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025645"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670734"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/23> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/3> ;
     dcb:hasValue "16111"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025645"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670734"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/24> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/3> ;
     dcb:hasValue "15950"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025646"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670735"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/25> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/4> ;
     dcb:hasValue "60"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025646"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670735"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/26> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/4> ;
     dcb:hasValue "80"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025647"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670736"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/27> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/4> ;
     dcb:hasValue "80"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025648"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670737"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/28> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/4> ;
     dcb:hasValue "90"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025648"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670737"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/29> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/4> ;
     dcb:hasValue "90"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025649"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670738"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/3> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/1> ;
     dcb:hasValue "10.00"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025632"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670722"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/30> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/4> ;
     dcb:hasValue "95"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025649"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670739"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/31> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/4> ;
     dcb:hasValue "94"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025650"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670739"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/32> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/4> ;
     dcb:hasValue "93"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025650"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670740"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/33> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/5> ;
     dcb:hasValue "2024-01-01"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025651"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670740"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/34> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/5> ;
     dcb:hasValue "2024-01-05"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025652"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670741"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/35> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/5> ;
     dcb:hasValue "2024-01-07"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025652"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670742"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/36> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/5> ;
     dcb:hasValue "2024-01-10"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025653"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670742"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/37> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/5> ;
     dcb:hasValue "2024-01-12"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025653"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670743"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/38> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/5> ;
     dcb:hasValue "2024-01-10"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025654"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670744"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/39> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/5> ;
     dcb:hasValue "2024-01-15"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025655"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670744"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/4> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/1> ;
     dcb:hasValue "21.85"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025633"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670723"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/40> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/5> ;
     dcb:hasValue "2024-01-20"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025655"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670745"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/41> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/6> ;
     dcb:hasValue "LIMS-001"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025656"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670745"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/42> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/6> ;
     dcb:hasValue "LIMS-002"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025656"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670746"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/43> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/6> ;
     dcb:hasValue "LIMS-003"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025657"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670747"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/44> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/6> ;
     dcb:hasValue "LIMS-004"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025658"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670747"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/45> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/6> ;
     dcb:hasValue "LIMS-005"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025658"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670748"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/46> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/6> ;
     dcb:hasValue "LIMS-006"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025659"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670749"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/47> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/6> ;
     dcb:hasValue "LIMS-007"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025659"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670749"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/48> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/6> ;
     dcb:hasValue "LIMS-008"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025660"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670750"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/5> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/1> ;
     dcb:hasValue "21.96"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025634"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670723"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/6> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/1> ;
     dcb:hasValue "23.25"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025634"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670724"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/7> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/1> ;
     dcb:hasValue "53.70"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025635"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670724"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/8> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/1> ;
     dcb:hasValue "40.00"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025636"^^xsd:dateTime .
+    dcterms:created "2025-09-11T08:34:22.670725"^^xsd:dateTime .
 
 <http://data-chat-bot.org/input_value/9> a dcb:InputValue ;
     dcb:hasParameter <http://data-chat-bot.org/parameter/2> ;
     dcb:hasValue "200"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.025636"^^xsd:dateTime .
-
-<http://data-chat-bot.org/material_select_option/10> a dcb:MaterialSelectOption,
-        dcb:UnitProcedure ;
-    dcterms:created "2025-08-26T06:24:36.013689"^^xsd:dateTime ;
-    skos:prefLabel "Product Conditioning" .
-
-<http://data-chat-bot.org/material_select_option/13> a dcb:MaterialSelectOption,
-        dcb:Operation ;
-    dcterms:created "2025-08-26T06:24:36.013691"^^xsd:dateTime ;
-    skos:prefLabel "Concentration Adjustment" .
-
-<http://data-chat-bot.org/material_select_option/14> a dcb:MaterialSelectOption,
-        dcb:Operation ;
-    dcterms:created "2025-08-26T06:24:36.013692"^^xsd:dateTime ;
-    skos:prefLabel "Chromatography - Elution" .
-
-<http://data-chat-bot.org/material_select_option/16> a dcb:MaterialSelectOption,
-        dcb:Operation ;
-    dcterms:created "2025-08-26T06:24:36.013693"^^xsd:dateTime ;
-    skos:prefLabel "Product Transfer" .
-
-<http://data-chat-bot.org/material_select_option/19> a dcb:MaterialSelectOption,
-        dcb:UnitProcedure ;
-    dcterms:created "2025-08-26T06:24:36.013695"^^xsd:dateTime ;
-    skos:prefLabel "Seed Train" .
-
-<http://data-chat-bot.org/material_select_option/21> a dcb:MaterialSelectOption,
-        dcb:UnitProcedure ;
-    dcterms:created "2025-08-26T06:24:36.013696"^^xsd:dateTime ;
-    skos:prefLabel "Fed Batch Fermentation" .
-
-<http://data-chat-bot.org/material_select_option/24> a dcb:MaterialSelectOption,
-        dcb:Operation ;
-    dcterms:created "2025-08-26T06:24:36.013698"^^xsd:dateTime ;
-    skos:prefLabel "Chromatography - Flowthrough" .
-
-<http://data-chat-bot.org/material_select_option/7> a dcb:MaterialSelectOption,
-        dcb:UnitProcedure ;
-    dcterms:created "2025-08-26T06:24:36.013687"^^xsd:dateTime ;
-    skos:prefLabel "Dead End Filtration" .
-
-<http://data-chat-bot.org/material_select_option/8> a dcb:MaterialSelectOption,
-        dcb:UnitProcedure ;
-    dcterms:created "2025-08-26T06:24:36.013688"^^xsd:dateTime ;
-    skos:prefLabel "Tangential Flow Filtration" .
-
-<http://data-chat-bot.org/material_select_option/9> a dcb:MaterialSelectOption,
-        dcb:UnitProcedure ;
-    dcterms:created "2025-08-26T06:24:36.013689"^^xsd:dateTime ;
-    skos:prefLabel "Formulation" .
+    dcterms:created "2025-09-11T08:34:22.670726"^^xsd:dateTime .
 
 <http://data-chat-bot.org/parameter_select_option/10> a dcb:ParameterSelectOption,
         dcb:Unit ;
-    dcterms:created "2025-08-26T06:24:35.999385"^^xsd:dateTime ;
+    dcterms:created "2025-09-11T08:34:22.642182"^^xsd:dateTime ;
     skos:prefLabel "kg" .
 
 <http://data-chat-bot.org/parameter_select_option/2> a dcb:ParameterGroup,
         dcb:ParameterSelectOption ;
-    dcterms:created "2025-08-26T06:24:35.999379"^^xsd:dateTime ;
+    dcterms:created "2025-09-11T08:34:22.642176"^^xsd:dateTime ;
     skos:prefLabel "Quality Control" .
 
 <http://data-chat-bot.org/parameter_select_option/3> a dcb:ParameterGroup,
         dcb:ParameterSelectOption ;
-    dcterms:created "2025-08-26T06:24:35.999380"^^xsd:dateTime ;
+    dcterms:created "2025-09-11T08:34:22.642178"^^xsd:dateTime ;
     skos:prefLabel "External Identifier" .
 
 <http://data-chat-bot.org/parameter_select_option/4> a dcb:ParameterGroup,
         dcb:ParameterSelectOption ;
-    dcterms:created "2025-08-26T06:24:35.999381"^^xsd:dateTime ;
+    dcterms:created "2025-09-11T08:34:22.642178"^^xsd:dateTime ;
     skos:prefLabel "Process Parameter" .
 
 <http://data-chat-bot.org/parameter_select_option/7> a dcb:ParameterSelectOption,
         dcb:Unit ;
-    dcterms:created "2025-08-26T06:24:35.999383"^^xsd:dateTime ;
+    dcterms:created "2025-09-11T08:34:22.642180"^^xsd:dateTime ;
     skos:prefLabel "%" .
 
 <http://data-chat-bot.org/parameter_select_option/8> a dcb:ParameterSelectOption,
         dcb:Unit ;
-    dcterms:created "2025-08-26T06:24:35.999384"^^xsd:dateTime ;
+    dcterms:created "2025-09-11T08:34:22.642181"^^xsd:dateTime ;
     skos:prefLabel "g/L" .
 
 <http://data-chat-bot.org/parameter_select_option/9> a dcb:ParameterSelectOption,
         dcb:Unit ;
-    dcterms:created "2025-08-26T06:24:35.999385"^^xsd:dateTime ;
+    dcterms:created "2025-09-11T08:34:22.642182"^^xsd:dateTime ;
     skos:prefLabel "g" .
 
 <http://data-chat-bot.org/parameter_type/date> a dcb:ParameterType ;
@@ -598,94 +656,144 @@ dcb:hasValue a rdf:Property ;
 <http://data-chat-bot.org/parameter_type/text> a dcb:ParameterType ;
     skos:prefLabel "Text" .
 
-<http://data-chat-bot.org/material_select_option/17> a dcb:MaterialSelectOption,
-        dcb:Operation ;
-    dcterms:created "2025-08-26T06:24:36.013694"^^xsd:dateTime ;
-    skos:prefLabel "Additive Addition" .
-
-<http://data-chat-bot.org/material_select_option/22> a dcb:MaterialSelectOption,
-        dcb:Operation ;
-    dcterms:created "2025-08-26T06:24:36.013697"^^xsd:dateTime ;
-    skos:prefLabel "Incubation" .
-
-<http://data-chat-bot.org/material_select_option/6> a dcb:MaterialSelectOption,
+<http://data-chat-bot.org/material_select_option/10> a dcb:MaterialSelectOption,
         dcb:UnitProcedure ;
-    dcterms:created "2025-08-26T06:24:36.013687"^^xsd:dateTime ;
-    skos:prefLabel "Column Chromatography" .
+    dcterms:created "2025-09-11T08:34:22.656194"^^xsd:dateTime ;
+    skos:prefLabel "Product Conditioning" .
+
+<http://data-chat-bot.org/material_select_option/13> a dcb:MaterialSelectOption,
+        dcb:Operation ;
+    dcterms:created "2025-09-11T08:34:22.656195"^^xsd:dateTime ;
+    skos:prefLabel "Concentration Adjustment" .
+
+<http://data-chat-bot.org/material_select_option/14> a dcb:MaterialSelectOption,
+        dcb:Operation ;
+    dcterms:created "2025-09-11T08:34:22.656196"^^xsd:dateTime ;
+    skos:prefLabel "Chromatography - Elution" .
+
+<http://data-chat-bot.org/material_select_option/16> a dcb:MaterialSelectOption,
+        dcb:Operation ;
+    dcterms:created "2025-09-11T08:34:22.656197"^^xsd:dateTime ;
+    skos:prefLabel "Product Transfer" .
+
+<http://data-chat-bot.org/material_select_option/19> a dcb:MaterialSelectOption,
+        dcb:UnitProcedure ;
+    dcterms:created "2025-09-11T08:34:22.656199"^^xsd:dateTime ;
+    skos:prefLabel "Seed Train" .
+
+<http://data-chat-bot.org/material_select_option/21> a dcb:MaterialSelectOption,
+        dcb:UnitProcedure ;
+    dcterms:created "2025-09-11T08:34:22.656200"^^xsd:dateTime ;
+    skos:prefLabel "Fed Batch Fermentation" .
+
+<http://data-chat-bot.org/material_select_option/24> a dcb:MaterialSelectOption,
+        dcb:Operation ;
+    dcterms:created "2025-09-11T08:34:22.656202"^^xsd:dateTime ;
+    skos:prefLabel "Chromatography - Flowthrough" .
+
+<http://data-chat-bot.org/material_select_option/7> a dcb:MaterialSelectOption,
+        dcb:UnitProcedure ;
+    dcterms:created "2025-09-11T08:34:22.656192"^^xsd:dateTime ;
+    skos:prefLabel "Dead End Filtration" .
+
+<http://data-chat-bot.org/material_select_option/8> a dcb:MaterialSelectOption,
+        dcb:UnitProcedure ;
+    dcterms:created "2025-09-11T08:34:22.656192"^^xsd:dateTime ;
+    skos:prefLabel "Tangential Flow Filtration" .
+
+<http://data-chat-bot.org/material_select_option/9> a dcb:MaterialSelectOption,
+        dcb:UnitProcedure ;
+    dcterms:created "2025-09-11T08:34:22.656193"^^xsd:dateTime ;
+    skos:prefLabel "Formulation" .
 
 <http://data-chat-bot.org/parameter_select_option/6> a dcb:ParameterSelectOption,
         dcb:Unit ;
-    dcterms:created "2025-08-26T06:24:35.999383"^^xsd:dateTime ;
+    dcterms:created "2025-09-11T08:34:22.642180"^^xsd:dateTime ;
     skos:prefLabel "" .
 
 <http://data-chat-bot.org/parameter_select_option/1> a dcb:ParameterGroup,
         dcb:ParameterSelectOption ;
-    dcterms:created "2025-08-26T06:24:35.999374"^^xsd:dateTime ;
+    dcterms:created "2025-09-11T08:34:22.642172"^^xsd:dateTime ;
     skos:prefLabel "Mass Balance" .
+
+<http://data-chat-bot.org/material_select_option/17> a dcb:MaterialSelectOption,
+        dcb:Operation ;
+    dcterms:created "2025-09-11T08:34:22.656198"^^xsd:dateTime ;
+    skos:prefLabel "Additive Addition" .
+
+<http://data-chat-bot.org/material_select_option/22> a dcb:MaterialSelectOption,
+        dcb:Operation ;
+    dcterms:created "2025-09-11T08:34:22.656201"^^xsd:dateTime ;
+    skos:prefLabel "Incubation" .
+
+<http://data-chat-bot.org/material_select_option/6> a dcb:MaterialSelectOption,
+        dcb:UnitProcedure ;
+    dcterms:created "2025-09-11T08:34:22.656191"^^xsd:dateTime ;
+    skos:prefLabel "Column Chromatography" .
 
 <http://data-chat-bot.org/parameter_type/number> a dcb:ParameterType ;
     skos:prefLabel "Number" .
-
-<http://data-chat-bot.org/material_select_option/1> a dcb:MaterialSelectOption,
-        dcb:Project ;
-    dcterms:created "2025-08-26T06:24:36.013680"^^xsd:dateTime ;
-    skos:prefLabel "Project A" .
-
-<http://data-chat-bot.org/material_select_option/3> a dcb:Department,
-        dcb:MaterialSelectOption ;
-    dcterms:created "2025-08-26T06:24:36.013685"^^xsd:dateTime ;
-    skos:prefLabel "Department A" .
-
-<http://data-chat-bot.org/material_select_option/5> a dcb:MaterialSelectOption,
-        dcb:Procedure ;
-    dcterms:created "2025-08-26T06:24:36.013686"^^xsd:dateTime ;
-    skos:prefLabel "Batch Manufacture" .
 
 <http://data-chat-bot.org/parameter/1> a dcb:Parameter ;
     dcb:hasParameterGroup <http://data-chat-bot.org/parameter_select_option/1> ;
     dcb:hasParameterType <http://data-chat-bot.org/parameter_type/number> ;
     dcb:hasUnit <http://data-chat-bot.org/parameter_select_option/8> ;
-    dcb:uuid "6ee630ed-4091-45e3-8573-97978ef77520"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.006460"^^xsd:dateTime ;
+    dcb:uuid "15d55a9b-8419-49a2-b05d-13b2afda1c93"^^xsd:string ;
+    dcterms:created "2025-09-11T08:34:22.649407"^^xsd:dateTime ;
     skos:prefLabel "Product Concentration" .
 
 <http://data-chat-bot.org/parameter/2> a dcb:Parameter ;
     dcb:hasParameterGroup <http://data-chat-bot.org/parameter_select_option/1> ;
     dcb:hasParameterType <http://data-chat-bot.org/parameter_type/number> ;
     dcb:hasUnit <http://data-chat-bot.org/parameter_select_option/10> ;
-    dcb:uuid "4c5771ec-c547-437f-b241-78712592d454"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.006472"^^xsd:dateTime ;
+    dcb:uuid "e4a6531c-f1d7-4027-a545-fb6a301ea059"^^xsd:string ;
+    dcterms:created "2025-09-11T08:34:22.649418"^^xsd:dateTime ;
     skos:prefLabel "Intermediate Mass" .
 
 <http://data-chat-bot.org/parameter/3> a dcb:Parameter ;
     dcb:hasParameterGroup <http://data-chat-bot.org/parameter_select_option/1> ;
     dcb:hasParameterType <http://data-chat-bot.org/parameter_type/number> ;
     dcb:hasUnit <http://data-chat-bot.org/parameter_select_option/9> ;
-    dcb:uuid "a4424151-c880-42bd-b464-91028581c91c"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.006478"^^xsd:dateTime ;
+    dcb:uuid "d75a263c-bce1-4fa8-91b5-e6520ed54b51"^^xsd:string ;
+    dcterms:created "2025-09-11T08:34:22.649423"^^xsd:dateTime ;
     skos:prefLabel "Product Mass" .
 
 <http://data-chat-bot.org/parameter/4> a dcb:Parameter ;
     dcb:hasParameterGroup <http://data-chat-bot.org/parameter_select_option/2> ;
     dcb:hasParameterType <http://data-chat-bot.org/parameter_type/number> ;
     dcb:hasUnit <http://data-chat-bot.org/parameter_select_option/7> ;
-    dcb:uuid "d3a2501c-fc36-4031-801d-2bd2093ea280"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.006483"^^xsd:dateTime ;
+    dcb:uuid "ec7b5815-14de-41fc-b60f-d5aefdf8f097"^^xsd:string ;
+    dcterms:created "2025-09-11T08:34:22.649427"^^xsd:dateTime ;
     skos:prefLabel "Product Purity" .
 
 <http://data-chat-bot.org/parameter/5> a dcb:Parameter ;
     dcb:hasParameterGroup <http://data-chat-bot.org/parameter_select_option/4> ;
     dcb:hasParameterType <http://data-chat-bot.org/parameter_type/date> ;
     dcb:hasUnit <http://data-chat-bot.org/parameter_select_option/6> ;
-    dcb:uuid "ddb1af36-e3e1-4830-9468-cd64e606bf2e"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.006489"^^xsd:dateTime ;
+    dcb:uuid "a9e71cba-4120-407c-a6dc-300f3b40fe71"^^xsd:string ;
+    dcterms:created "2025-09-11T08:34:22.649430"^^xsd:dateTime ;
     skos:prefLabel "Start Date of Execution" .
 
 <http://data-chat-bot.org/parameter/6> a dcb:Parameter ;
     dcb:hasParameterGroup <http://data-chat-bot.org/parameter_select_option/3> ;
     dcb:hasParameterType <http://data-chat-bot.org/parameter_type/text> ;
     dcb:hasUnit <http://data-chat-bot.org/parameter_select_option/6> ;
-    dcb:uuid "e364b7c7-bde0-4b48-ae85-8fb5d8ee8236"^^xsd:string ;
-    dcterms:created "2025-08-26T06:24:36.006493"^^xsd:dateTime ;
+    dcb:uuid "5745e024-1dea-4f39-bc5a-7a8581b00b17"^^xsd:string ;
+    dcterms:created "2025-09-11T08:34:22.649435"^^xsd:dateTime ;
     skos:prefLabel "LIMS - Material ID" .
+
+<http://data-chat-bot.org/material_select_option/1> a dcb:MaterialSelectOption,
+        dcb:Project ;
+    dcterms:created "2025-09-11T08:34:22.656184"^^xsd:dateTime ;
+    skos:prefLabel "Project A" .
+
+<http://data-chat-bot.org/material_select_option/3> a dcb:Department,
+        dcb:MaterialSelectOption ;
+    dcterms:created "2025-09-11T08:34:22.656189"^^xsd:dateTime ;
+    skos:prefLabel "Department A" .
+
+<http://data-chat-bot.org/material_select_option/5> a dcb:MaterialSelectOption,
+        dcb:Procedure ;
+    dcterms:created "2025-09-11T08:34:22.656191"^^xsd:dateTime ;
+    skos:prefLabel "Batch Manufacture" .
 

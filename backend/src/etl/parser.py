@@ -60,6 +60,7 @@ class TripleParser:
             {'property': self.dcb.hasProject, 'domain': self.dcb.Material, 'range': self.dcb.MaterialSelectOption},
             {'property': self.dcb.hasDepartment, 'domain': self.dcb.Material, 'range': self.dcb.MaterialSelectOption},
             {'property': self.dcb.hasProcedure, 'domain': self.dcb.Material, 'range': self.dcb.MaterialSelectOption},
+            {'property': self.dcb.hasBatchOrExperimentId, 'domain': self.dcb.Material, 'range': XSD.string}, # no select type -- can point directly to its literal
             {'property': self.dcb.hasUnitProcedure, 'domain': self.dcb.Material, 'range': self.dcb.MaterialSelectOption},
             {'property': self.dcb.hasOperation, 'domain': self.dcb.Material, 'range': self.dcb.MaterialSelectOption},
             # Parameter related
@@ -131,10 +132,11 @@ class TripleParser:
         self.g.add((instance, self.dcb.hasProject, self.dcb[f"material_select_option/{row['project']}"])) # bridge to material_select_option
         self.g.add((instance, self.dcb.hasDepartment, self.dcb[f"material_select_option/{row['department']}"]))
         self.g.add((instance, self.dcb.hasProcedure, self.dcb[f"material_select_option/{row['procedure']}"]))
+        self.g.add((instance, self.dcb.hasBatchOrExperimentId, Literal(row['batch_id'], datatype=XSD.string))) # important -- point to literal
         self.g.add((instance, self.dcb.hasUnitProcedure, self.dcb[f"material_select_option/{row['unit_procedure']}"]))
         self.g.add((instance, self.dcb.hasOperation, self.dcb[f"material_select_option/{row['operation']}"]))
 
-        self.g.add((instance, SKOS.prefLabel, Literal(row['name'])))
+        self.g.add((instance, SKOS.prefLabel, Literal(row['material_name'])))
         self.g.add((instance, DCTERMS.description, Literal(row['description'])))
 
 
